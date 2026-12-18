@@ -58,9 +58,13 @@
 <br>
 
 <p align="center">
-  <img align="middle" height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabrisarmiento&theme=transparent&animation=sequence&name=sabrisarmiento&title_color=b565ff&text_color=e0e0e0&bg_color=1e112a&border_color=1e112a&icon_color=a020f0&chart_color=c77dff" alt="Profile Details" />
+  <img width="72%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabrisarmiento&theme=transparent&animation=sequence&name=sabrisarmiento&title_color=b565ff&text_color=e0e0e0&bg_color=1e112a&border_color=1e112a&icon_color=a020f0&chart_color=c77dff" alt="Profile Details" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/sabrisarmiento"><img align="middle" height="165" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=sabrisarmiento&layout=compact&langs_count=8&bg_color=1e112a&title_color=b565ff&text_color=e0e0e0&hide_border=true&count_private=true&disable_animations=false" alt="Most Used Languages" /></a>
   &nbsp;
-  <a href="https://github.com/sabrisarmiento"><img align="middle" height="175" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=sabrisarmiento&layout=compact&langs_count=8&bg_color=1e112a&title_color=b565ff&text_color=e0e0e0&hide_border=true&count_private=true" alt="Most Used Languages" /></a>
+  <img align="middle" height="165" src="https://streak-stats.demolab.com/?user=sabrisarmiento&background=1e112a&border=1e112a&stroke=3a2152&ring=a020f0&fire=c77dff&currStreakNum=e0e0e0&sideNums=b565ff&currStreakLabel=c77dff&sideLabels=b565ff&dates=e0e0e0&disable_animations=false" alt="Streak Stats" />
 </p>
 
 <br>
