@@ -1,36 +1,36 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=A020F0&height=80&section=header" alt="Header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e112a,100:a020f0&height=100&section=header" alt="Header"/>
 
 <div align="center">
   <img width="33%" src="https://github.com/hak553/photoToProfile/blob/main/Programming%20Computer.svg" alt="Developer Laptop">
 </div>
 
 <div align="center">
-  
   <samp>
-      <br>
-      Hi there! I'm <b>Sabrina Araceli Sarmiento</b>
+    <br>
+    Hi there! I'm <b>Sabrina Araceli Sarmiento</b>
   </samp>
-</div>
-
-<div align="center" width="100%">
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=A020F0&width=900&size=22&center=true&lines=I+am+from+Argentina;I'm+a+student+of+Computer+Engineering;Be+welcome!" alt="Typing SVG"/>
-  <br>
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=A020F0&width=900&size=22&center=true&lines=Soy+de+Argentina;Soy+estudiante+de+Ingenier%C3%ADa+en+Inform%C3%A1tica;Bienvenido!" alt="Typing SVG"/>
-  
-</div>
-
-<div align="center">
-  <img width="60%" src="https://capsule-render.vercel.app/api?type=rect&color=A020F0&height=2" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/sabri_♡-black" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3500&pause=1000&color=B565FF&center=true&vCenter=true&width=750&lines=Computer+Engineering+student+at+FIUBA;I'm+from+Buenos+Aires%2C+Argentina;Be+welcome!" alt="Typing SVG EN"/>
 </div>
-      
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3500&pause=1000&color=B565FF&center=true&vCenter=true&width=750&lines=Estudiante+de+Ing.+Inform%C3%A1tica+en+FIUBA;Soy+de+Buenos+Aires%2C+Argentina;Bienvenido%2Fa!" alt="Typing SVG ES"/>
+</div>
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1e112a,50:a020f0,100:1e112a&height=3" alt="Divider" />
+
+<br>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/sabri_♡-1e112a?style=flat" />
+</div>
+
 <br>
 
 <div align="center">
@@ -53,27 +53,27 @@
 
 <br>
 
-<div align="center">
-  <img width="60%" src="https://capsule-render.vercel.app/api?type=rect&color=A020F0&height=2" />
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1e112a,50:a020f0,100:1e112a&height=3" alt="Divider" />
 
-<br>
 <br>
 
 <p align="center">
-  <img align="middle" width="64%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabrisarmiento&theme=midnight_purple" alt="Profile Details" />
-  <a href="https://github.com/sabrisarmiento">
-    <img align="middle" width="34%" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=sabrisarmiento&layout=compact&langs_count=8&theme=midnight-purple&count_private=true&hide_border=true" alt="Most Used Languages" />
-  </a>
+  <img align="middle" height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabrisarmiento&theme=transparent&animation=sequence&name=sabrisarmiento&title_color=b565ff&text_color=e0e0e0&bg_color=1e112a&border_color=1e112a&icon_color=a020f0&chart_color=c77dff" alt="Profile Details" />
+  &nbsp;
+  <a href="https://github.com/sabrisarmiento"><img align="middle" height="175" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=sabrisarmiento&layout=compact&langs_count=8&bg_color=1e112a&title_color=b565ff&text_color=e0e0e0&hide_border=true&count_private=true" alt="Most Used Languages" /></a>
 </p>
 
 <br>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1e112a,50:a020f0,100:1e112a&height=3" alt="Divider" />
+
+<br>
+
 <div align="center">
-  <samp><b>♡ Tech Stack:</b></samp>
+  <samp>✦ Tech Stack &amp; Tools ✦</samp>
 </div>
 
-<div align="center" style="display: inline_block"><br>
+<div align="center"><br>
   <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/C.svg" alt="C" />
   <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" alt="CSS" />
   <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" alt="Docker" />
@@ -91,16 +91,13 @@
 </div>
 
 <br>
-<br>
 
-<div align="center">
-  <img width="60%" src="https://capsule-render.vercel.app/api?type=rect&color=A020F0&height=2" />
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1e112a,50:a020f0,100:1e112a&height=3" alt="Divider" />
 
 <br>
 
 <div align="center">
-  <samp><b>♡ Featured Projects:</b></samp>
+  <samp>✦ Featured Projects ✦</samp>
   <br>
   <br>
   <samp>
@@ -111,43 +108,30 @@
 
 <br>
 
-<div align="center">
-  <img width="60%" src="https://capsule-render.vercel.app/api?type=rect&color=A020F0&height=2" />
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1e112a,50:a020f0,100:1e112a&height=3" alt="Divider" />
 
 <br>
 
+<div align="center" id="contact-me">
+  <samp>✦ Contact Me ✦</samp>
+</div>
+<br>
 <div align="center">
-  <samp>
-    <b>
-      ♡ Contact me:
-    </b>
-  </samp>
-  <br>
-  <br>
-
-  <a href="mailto:sabrisarmientodev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-dd4b40?style=for-the-badge&logo=gmail&logoColor=fff" />
-  </a>
-  <!--
-  <a href="https://www.linkedin.com/in/tu-linkedin/">
-    <img src="https://img.shields.io/badge/LinkedIn-007ab9?style=for-the-badge&logo=linkedin&logoColor=fff" />
-  </a>
+  <a href="mailto:sabrisarmientodev@gmail.com"><img src="https://img.shields.io/badge/GMAIL-1e112a?style=for-the-badge&logo=gmail&logoColor=c77dff" alt="Gmail" /></a>&nbsp;<!--
+  <a href="https://www.linkedin.com/in/tu-linkedin/"><img src="https://img.shields.io/badge/LINKEDIN-1e112a?style=for-the-badge&logo=linkedin&logoColor=c77dff" alt="LinkedIn" /></a>&nbsp;
   -->
 </div>
 
 <br>
 
-<div align="center">
-  <img width="60%" src="https://capsule-render.vercel.app/api?type=rect&color=A020F0&height=2" />
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1e112a,50:a020f0,100:1e112a&height=3" alt="Divider" />
 
 <br>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=sabrisarmiento&style=flat-square&color=A020F0" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=sabrisarmiento&style=for-the-badge&color=1e112a&label=VISITS" alt="Profile views" />
 </div>
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=A020F0&height=80&section=footer" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e112a,100:a020f0&height=100&section=footer" alt="Footer"/>
