@@ -60,12 +60,12 @@
 <br>
 <br>
 
-<div align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabrisarmiento&theme=midnight_purple" alt="Profile Details" />
+<p align="center">
+  <img align="middle" width="64%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabrisarmiento&theme=midnight_purple" alt="Profile Details" />
   <a href="https://github.com/sabrisarmiento">
-    <img height="165" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=sabrisarmiento&layout=compact&langs_count=8&theme=midnight-purple&count_private=true&hide_border=true" alt="Most Used Languages" />
+    <img align="middle" width="34%" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=sabrisarmiento&layout=compact&langs_count=8&theme=midnight-purple&count_private=true&hide_border=true" alt="Most Used Languages" />
   </a>
-</div>
+</p>
 
 <br>
 
