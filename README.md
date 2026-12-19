@@ -119,11 +119,12 @@
 <div align="center" id="contact-me">
   <samp>✦ Contact Me ✦</samp>
 </div>
+
 <br>
+
 <div align="center">
-  <a href="mailto:sabrisarmientodev@gmail.com"><img src="https://img.shields.io/badge/GMAIL-1e112a?style=for-the-badge&logo=gmail&logoColor=c77dff" alt="Gmail" /></a>&nbsp;<!--
-  <a href="https://www.linkedin.com/in/tu-linkedin/"><img src="https://img.shields.io/badge/LINKEDIN-1e112a?style=for-the-badge&logo=linkedin&logoColor=c77dff" alt="LinkedIn" /></a>&nbsp;
-  -->
+  <a href="mailto:sabrisarmientodev@gmail.com"><img src="https://img.shields.io/badge/GMAIL-1e112a?style=for-the-badge&logo=gmail&logoColor=c77dff" alt="Gmail" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sabrisarmiento"><img src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-1e112a?style=for-the-badge&logo=linkedin&logoColor=c77dff" alt="LinkedIn" /></a>&nbsp;
 </div>
 
 <br>
