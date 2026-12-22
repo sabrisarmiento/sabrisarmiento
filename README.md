@@ -105,7 +105,7 @@
   <br>
   <br>
   <samp>
-    <a href="https://github.com/sabrisarmiento/dungeon-escape-java">Dungeon Escape Java</a> — Dungeon crawler game built with Java, custom data structures &amp; JUnit
+    <a href="https://github.com/sabrisarmiento/dungeon-escape-java">Dungeon Escape Java</a> — Dungeon crawler game built with Java, custom data structures &amp; JUnit<br>
     <a href="https://github.com/sabrisarmiento/fiuba-academic-platform"><b>Panel FIUBA</b></a> — Academic management web platform built with Flask, Jinja2, MySQL &amp; Docker Compose<br>
     <a href="https://github.com/sabrisarmiento/prode-worldcup-2026-api-backend"><b>Prode World Cup 2026 API</b></a> — RESTful backend API built with Python &amp; Flask
   </samp>
